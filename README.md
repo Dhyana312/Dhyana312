@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00c9a7&height=200&section=header&text=Dhyana&fontSize=60&fontColor=ffffff" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Python+%7C+React+%7C+Machine+Learning;Building+AI+apps+and+dashboards" alt="Typing intro" />
+<img src="./profile.svg" width="100%" alt="Dhyana Dave, CSE student at GSFC University. Projects: Gatherly, StreamIndia. Power BI intern." />
+
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,react,nodejs,express,flask,postgres,mongodb,docker,git&perline=7" alt="Tech stack" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Dhyana312&theme=tokyonight&hide_border=true&border_radius=0" alt="GitHub streak" />
+
 
 </div>
 
